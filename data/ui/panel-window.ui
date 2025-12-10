@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interface>
+  <requires lib="gtk" version="4.0"/>
+  <template class="PanelWindow" parent="AdwWindow">
+    <property name="height-request">0</property>
+    <property name="width-request">0</property>
+    <property name="content">
+      <object class="GtkOverlay">
+        <property name="child">
+          <object class="GtkCenterBox" id="container">
+            <child type="start">
+              <object class="GtkBox" id="left_box">
+                <property name="halign">start</property>
+                <child>
+                  <object class="GtkLabel">
+                    <property name="label">Left box</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child type="center">
+              <object class="GtkBox" id="center_box">
+                <property name="halign">center</property>
+                <child>
+                  <object class="GtkLabel">
+                    <property name="label">Center box</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child type="end">
+              <object class="GtkBox" id="right_box">
+                <property name="halign">end</property>
+                <child>
+                  <object class="GtkLabel">
+                    <property name="label">Right box</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </property>
+      </object>
+    </property>
+  </template>
+</interface>
